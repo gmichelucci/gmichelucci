@@ -67,6 +67,10 @@ Whether I am developing complex deterministic simulation loops, designing Godot 
   - **Tech Stack**: C# (.NET Framework), Win32 Low-Level Hooks, Windows UI Automation, PowerShell, FFmpeg.
   - **Focus**: Filtering real human input from bots (`LLMHF_INJECTED` / `LLKHF_INJECTED`), privacy-safe humanized activity logs, and automatic webcam capture.
 
+- **EVE Echoes Lab Automation** *(Private Project — Contact for Access)*: Python automation suite and Android emulation research lab for EVE Echoes workflows.
+  - **Tech Stack**: Python, Android Emulation & Automation Tooling, Static Analysis.
+  - **Focus**: Automated workflow orchestration, emulator tooling, and mobile architecture research. *Interested in access or more details? Reach out via [email](mailto:gf.michelucci@gmail.com) or the links in **Let's Connect** below.*
+
 ---
 
 ### 🛰️ Technical Expertise
