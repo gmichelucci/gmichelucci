@@ -51,17 +51,21 @@ Whether I am developing complex deterministic simulation loops, designing Godot 
 #### **Software Engineering**
 **Creator & Maintainer**
 
-- **[V0id-OS](https://github.com/gmichelucci/V0id-OS)**: Sovereign Autonomous Multi-Studio Operating System.
-  - **Tech Stack**: Next.js, SQLite, HTML, AI Orchestration.
-  - **Focus**: Autonomous agents, self-healing systems, and advanced AI orchestration.
+- **[MyRose](https://github.com/gmichelucci/myrose)**: Web/PWA SaaS management and booking platform for lash & aesthetic studios.
+  - **Tech Stack**: React 19, TypeScript, Vite, Tailwind CSS, Supabase (Auth, Multi-Tenant Postgres RLS, Storage, Deno Edge Functions), Stripe, Vitest.
+  - **Focus**: Smart scheduling & public booking portal, digital anamnesis forms, canvas lash mapping, inventory/financials, and Stripe subscriptions.
 
-- **[Gabisa-V0id-Seller](https://github.com/gmichelucci/Gabisa-V0id-Seller)**: Advanced seller and operational tools.
-  - **Tech Stack**: Python.
-  - **Focus**: Process automation and advanced tooling for seamless operations.
+- **[V0id-OS](https://github.com/gmichelucci/V0id-OS)**: Sovereign Autonomous Multi-Studio Operating System & AI Production Engine.
+  - **Tech Stack**: TypeScript, Next.js, Remotion, SQLite, Multi-Agent AI Orchestration.
+  - **Focus**: Autonomous multi-agent workflows, multimodal media production, and 24/7 self-healing systems.
 
+- **[Gabisa-V0id-Seller](https://github.com/gmichelucci/Gabisa-V0id-Seller)**: Autonomous B2B Dropshipping & Crossdocking Engine for marketplace operations.
+  - **Tech Stack**: Python (FastAPI), Google Gemini AI, Supabase, WhatsApp Microservice (Baileys).
+  - **Focus**: End-to-end Mercado Livre listing generation, freight triage, direct supplier dispatch, and automated B2B post-sale conversion.
 
-
-
+- **[pc-watchdog](https://github.com/gmichelucci/pc-watchdog)**: Native Windows physical-input activity monitor & webcam watchdog.
+  - **Tech Stack**: C# (.NET Framework), Win32 Low-Level Hooks, Windows UI Automation, PowerShell, FFmpeg.
+  - **Focus**: Filtering real human input from bots (`LLMHF_INJECTED` / `LLKHF_INJECTED`), privacy-safe humanized activity logs, and automatic webcam capture.
 
 ---
 
@@ -69,20 +73,26 @@ Whether I am developing complex deterministic simulation loops, designing Godot 
 
 ```yaml
 Game Engineering:   Godot Engine 4 (GDScript, Shaders, Custom Resources)
-Languages:          GDScript, C#, Python, TypeScript, HTML, Shell / PowerShell
-Backend & Cloud:    Supabase (Auth, Postgres, Cloud Saves), SQLite, WebRTC Signaling
-Tools & Workflow:   Git, GitHub Actions CI/CD, VS Code, Next.js, Butler (Itch.io)
+Languages:          TypeScript, C#, Python, GDScript, HTML, Shell / PowerShell
+Frontend & UI:      React 19, Next.js, Vite, Tailwind CSS, Remotion
+Backend & Cloud:    Supabase (Auth, Postgres RLS, Edge Functions, Storage), FastAPI, SQLite, Stripe, WebRTC
+Systems & Tools:    Win32 API / UI Automation, FFmpeg, Git, GitHub Actions CI/CD, Vitest, Butler (Itch.io)
 ```
 
 <p align="center">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
   <img src="https://img.shields.io/badge/Godot%204-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" />
   <img src="https://img.shields.io/badge/GDScript-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" />
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
+  <img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
   <img src="https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
 </p>
 
