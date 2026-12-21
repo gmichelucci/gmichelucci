@@ -63,9 +63,13 @@ Whether I am developing complex deterministic simulation loops, designing Godot 
   - **Tech Stack**: Python (FastAPI), Google Gemini AI, Supabase, WhatsApp Microservice (Baileys).
   - **Focus**: End-to-end Mercado Livre listing generation, freight triage, direct supplier dispatch, and automated B2B post-sale conversion.
 
-- **[pc-watchdog](https://github.com/gmichelucci/pc-watchdog)**: Native Windows physical-input activity monitor & webcam watchdog.
-  - **Tech Stack**: C# (.NET Framework), Win32 Low-Level Hooks, Windows UI Automation, PowerShell, FFmpeg.
-  - **Focus**: Filtering real human input from bots (`LLMHF_INJECTED` / `LLKHF_INJECTED`), privacy-safe humanized activity logs, and automatic webcam capture.
+- **[pc-watchdog](https://github.com/gmichelucci/pc-watchdog)**: Native Windows desktop GUI monitor for human-only physical input & webcam capture.
+  - **Tech Stack**: C# (.NET Framework / WinForms), Win32 Low-Level Hooks, Windows UI Automation, PowerShell, FFmpeg.
+  - **Focus**: Filtering physical human input from bots (`LLMHF_INJECTED` / `LLKHF_INJECTED`), AI-style narrated activity reports with session summaries (password-safe), unified log/photo gallery, and automatic webcam capture.
+
+- **[phone-watchdog](https://github.com/gmichelucci/phone-watchdog)**: Native Android background watchdog app with front-camera capture & narrated reports.
+  - **Tech Stack**: Kotlin, Android SDK, CameraX, Foreground Service (`LifecycleService`), Motion Sensors.
+  - **Focus**: Background detection of physical phone movement, screen wake, and unlock events with automatic front-camera capture, AI-style session summaries, and an all-in-one dark UI.
 
 - **EVE Echoes Lab Automation** *(Private Project — Contact for Access)*: Python automation suite and Android emulation research lab for EVE Echoes workflows.
   - **Tech Stack**: Python, Android Emulation & Automation Tooling, Static Analysis.
@@ -77,8 +81,8 @@ Whether I am developing complex deterministic simulation loops, designing Godot 
 
 ```yaml
 Game Engineering:   Godot Engine 4 (GDScript, Shaders, Custom Resources)
-Languages:          TypeScript, C#, Python, GDScript, HTML, Shell / PowerShell
-Frontend & UI:      React 19, Next.js, Vite, Tailwind CSS, Remotion
+Languages:          TypeScript, C#, Kotlin, Python, GDScript, HTML, Shell / PowerShell
+Frontend & Mobile:  React 19, Next.js, Vite, Tailwind CSS, Remotion, Android SDK (CameraX)
 Backend & Cloud:    Supabase (Auth, Postgres RLS, Edge Functions, Storage), FastAPI, SQLite, Stripe, WebRTC
 Systems & Tools:    Win32 API / UI Automation, FFmpeg, Git, GitHub Actions CI/CD, Vitest, Butler (Itch.io)
 ```
@@ -89,6 +93,8 @@ Systems & Tools:    Win32 API / UI Automation, FFmpeg, Git, GitHub Actions CI/CD
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
   <img src="https://img.shields.io/badge/Godot%204-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" />
   <img src="https://img.shields.io/badge/GDScript-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" />
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
