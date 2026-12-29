@@ -67,9 +67,9 @@ Whether I am developing complex deterministic simulation loops, designing Godot 
   - **Tech Stack**: C# (.NET Framework / WinForms), Win32 Low-Level Hooks, Windows UI Automation, PowerShell, FFmpeg.
   - **Focus**: Filtering physical human input from bots (`LLMHF_INJECTED` / `LLKHF_INJECTED`), AI-style narrated activity reports with session summaries (password-safe), unified log/photo gallery, and automatic webcam capture.
 
-- **[phone-watchdog](https://github.com/gmichelucci/phone-watchdog)**: Native Android background watchdog app with front-camera capture & narrated reports.
-  - **Tech Stack**: Kotlin, Android SDK, CameraX, Foreground Service (`LifecycleService`), Motion Sensors.
-  - **Focus**: Background detection of physical phone movement, screen wake, and unlock events with automatic front-camera capture, AI-style session summaries, and an all-in-one dark UI.
+- **[phone-watchdog](https://github.com/gmichelucci/phone-watchdog)**: Native Android anti-intrusion watchdog app with front-camera capture & narrated reports.
+  - **Tech Stack**: Kotlin, Android SDK, Camera2 API, DeviceAdmin (`watch-login`), UsageStatsManager, Foreground Service.
+  - **Focus**: Background detection of wrong PIN/password attempts, opened apps, screen wake, unlock, and physical movement with automatic on-demand front-camera capture, AI-style session summaries, and Play-Store-ready signed builds.
 
 - **[ChivalryPorting](https://github.com/gmichelucci/ChivalryPorting)**: Open-source CLI & Blender 4.2+ asset and map porting toolkit for local Chivalry 2 (Unreal Engine 4.25+) installations.
   - **Tech Stack**: Node.js (JavaScript), Python (Blender 4.2+ Add-on), CUE4Parse.CLI, UModel (UE 4.25+).
