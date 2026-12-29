@@ -71,6 +71,10 @@ Whether I am developing complex deterministic simulation loops, designing Godot 
   - **Tech Stack**: Kotlin, Android SDK, CameraX, Foreground Service (`LifecycleService`), Motion Sensors.
   - **Focus**: Background detection of physical phone movement, screen wake, and unlock events with automatic front-camera capture, AI-style session summaries, and an all-in-one dark UI.
 
+- **[ChivalryPorting](https://github.com/gmichelucci/ChivalryPorting)**: Open-source CLI & Blender 4.2+ asset and map porting toolkit for local Chivalry 2 (Unreal Engine 4.25+) installations.
+  - **Tech Stack**: Node.js (JavaScript), Python (Blender 4.2+ Add-on), CUE4Parse.CLI, UModel (UE 4.25+).
+  - **Focus**: Zero-dependency Unreal `.pak` v9 indexing (~52k `.uasset` & 373 `.umap` files), `.glb`/PBR batch export, and automated Blender Principled BSDF wiring & `.umap` level reconstruction.
+
 - **EVE Echoes Lab Automation** *(Private Project — Contact for Access)*: Python automation suite and Android emulation research lab for EVE Echoes workflows.
   - **Tech Stack**: Python, Android Emulation & Automation Tooling, Static Analysis.
   - **Focus**: Automated workflow orchestration, emulator tooling, and mobile architecture research. *Interested in access or more details? Reach out via [email](mailto:gf.michelucci@gmail.com) or the links in **Let's Connect** below.*
@@ -80,10 +84,10 @@ Whether I am developing complex deterministic simulation loops, designing Godot 
 ### 🛰️ Technical Expertise
 
 ```yaml
-Game Engineering:   Godot Engine 4 (GDScript, Shaders, Custom Resources)
-Languages:          TypeScript, C#, Kotlin, Python, GDScript, HTML, Shell / PowerShell
+Game Engineering:   Godot Engine 4 (GDScript, Shaders, Custom Resources), Blender Python API
+Languages:          TypeScript, JavaScript, C#, Kotlin, Python, GDScript, HTML, Shell / PowerShell
 Frontend & Mobile:  React 19, Next.js, Vite, Tailwind CSS, Remotion, Android SDK (CameraX)
-Backend & Cloud:    Supabase (Auth, Postgres RLS, Edge Functions, Storage), FastAPI, SQLite, Stripe, WebRTC
+Backend & Cloud:    Node.js, Supabase (Auth, Postgres RLS, Edge Functions, Storage), FastAPI, SQLite, Stripe, WebRTC
 Systems & Tools:    Win32 API / UI Automation, FFmpeg, Git, GitHub Actions CI/CD, Vitest, Butler (Itch.io)
 ```
 
@@ -103,6 +107,8 @@ Systems & Tools:    Win32 API / UI Automation, FFmpeg, Git, GitHub Actions CI/CD
   <img src="https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
 </p>
 
